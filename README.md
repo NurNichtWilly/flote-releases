@@ -10,7 +10,7 @@ Press **⌥⌘N** to open a floating note from any app. When you want to browse 
 
 macOS 14 or later · Apple Silicon and Intel
 
-![The flote workspace in the Paper style, with the navigation sidebar, a list of notes and an open Markdown note](screenshots/workspace-paper.png)
+![The flote Paper workspace showing a coastal notebook and a Markdown note with checkboxes, nested lists and a quote](screenshots/workspace-paper.png)
 
 ## What you can do
 
@@ -23,12 +23,9 @@ macOS 14 or later · Apple Silicon and Intel
 
 ## Screenshots
 
-<p>
-  <img src="screenshots/floating-markdown-note.jpg" width="44%" alt="Floating Markdown note with nested bullets, task checkboxes, a numbered list and a quote">
-  <img src="screenshots/quick-search.jpg" width="53%" alt="Floating Quick Search showing matching titles and excerpts for river">
-</p>
+![A floating Markdown note with checkboxes and nested lists beside Quick Search results for “tide”](screenshots/capture-and-search.png)
 
-*Floating note editor and Quick Search.*
+[View the floating editor](screenshots/floating-markdown-note.jpg) · [View Quick Search](screenshots/quick-search.jpg)
 
 <details>
 <summary>Workspace in the Clear style with Dark appearance</summary>
