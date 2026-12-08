@@ -8,18 +8,19 @@ Press **⌥⌘N** to open a floating note from any app. When you want to browse 
 
 **[Download flote for macOS](https://github.com/NurNichtWilly/flote-releases/releases/latest)** · [Release notes](RELEASE-NOTES.md)
 
-macOS 14 or later · Apple Silicon and Intel
+flote 4.4 · macOS 14 or later · Apple Silicon and Intel
 
 ![The flote Paper workspace showing a coastal notebook and a Markdown note with checkboxes, nested lists and a quote](screenshots/workspace-paper.png)
 
 ## What you can do
 
 - **Capture and edit.** Open a floating note with **⌥⌘N**. Write Markdown with live formatting, nested lists, checkboxes and images. Use the slash menu for templates and editing commands.
-- **Find and organise notes.** Open Quick Search with **⌥⌘S**, or browse the workspace with full-text search, tag filters and favourites. Choose a Clear or Paper workspace style.
+- **Find and organise notes.** Open Quick Search with **⌥⌘S**, or browse the workspace with full-text search, tag filters and favourites. Choose a Clear or Paper workspace style. Workspace search stays in place when you switch tools.
 - **Use Obsidian or the terminal.** Open the same Markdown files in Obsidian or work with them using the bundled CLI. When you change collections, you can move your notes and images and preview supported link updates. [Obsidian and CLI guide](VAULT-AND-CLI.md)
-- **Track tasks and time.** Work with Markdown tasks and optional Apple Reminders integration. Start a timer from a task or the menu bar, review daily and weekly totals, and export to CSV.
+- **Track tasks and time.** Work with Markdown tasks and optional Apple Reminders integration. Start a timer from a task or the menu bar, review daily and weekly totals, and export to CSV. Pomodoro and Sit / Stand run independently of task time.
+- **See your calendar.** Connect Apple Calendar to see upcoming events from selected calendars in the workspace.
 - **Dictate and transcribe.** Dictate into notes or use optional system-wide Fn dictation on supported Macs. Meeting capture is experimental and can record a local transcript with optional audio retention. [Dictation guide](DICTATION.md) · [Meeting setup](MEETINGS.md)
-- **Add AI when you want it.** Keyword search works offline. Optional features include semantic search, chat with notes, tag suggestions and daily reports. Local model options and cloud providers depend on the feature and your settings. [AI setup](AI-GENERATION.md) · [Daily reports](DAILY-REPORTS.md)
+- **Add AI when you want it.** Keyword search works offline. Optional features include semantic search, chat with notes, tag suggestions and daily reports. The compact chat scrolls related notes with the conversation in short windows. Local model options and cloud providers depend on the feature and your settings. [AI setup](AI-GENERATION.md) · [Daily reports](DAILY-REPORTS.md)
 
 ## Screenshots
 
