@@ -4,21 +4,21 @@ These dependencies retain their upstream licenses; this document does not assign
 
 | Dependency | Version | Revision | Original texts |
 |---|---|---|---|
-| [Argmax OSS / WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) | 1.1.1 | `1bbc57cb7fe6410248a685b1c5a3c6d56adc2ed4` | [MIT license](licenses/argmax-oss-swift-LICENSE), [incorporated third-party notices](licenses/argmax-oss-swift-NOTICES) |
-| [FluidAudio](https://github.com/FluidInference/FluidAudio) | 0.17.3 | `a6b826ce9a09028fc685a4b32a8927ec920c3188` | [Apache 2.0 license](licenses/fluidaudio-LICENSE), [fastcluster](licenses/fluidaudio-fastcluster-LICENSE.md), [VBx](licenses/fluidaudio-vbx-LICENSE.md), [NeMo](licenses/fluidaudio-NemoTextProcessing-LICENSE.md), [Japanese G2P](licenses/fluidaudio-JapaneseG2P-LICENSE.md), [Kokoro G2P](licenses/fluidaudio-KokoroAneSpanishFrenchG2P-LICENSE.md) |
+| [Argmax OSS / WhisperKit](https://github.com/argmaxinc/argmax-oss-swift) | 1.2.0 | `a2e6e622cb6d26dda8df9f3182bd72575432e655` | [MIT license](licenses/argmax-oss-swift-LICENSE), [incorporated third-party notices](licenses/argmax-oss-swift-NOTICES) |
+| [FluidAudio](https://github.com/FluidInference/FluidAudio) | 0.18.8 | `7e73ea3099706a21cf06e478c4440d1e9cdd0830` | [Apache 2.0 license](licenses/fluidaudio-LICENSE), [fastcluster](licenses/fluidaudio-fastcluster-LICENSE.md), [VBx](licenses/fluidaudio-vbx-LICENSE.md), [NeMo](licenses/fluidaudio-NemoTextProcessing-LICENSE.md), [Japanese G2P](licenses/fluidaudio-JapaneseG2P-LICENSE.md), [Kokoro G2P](licenses/fluidaudio-KokoroAneSpanishFrenchG2P-LICENSE.md) |
 | [Swift Argument Parser](https://github.com/apple/swift-argument-parser) | 1.8.2 | `6a52f3251125d74daf04fcbd5e6f08a75d074382` | [LICENSE](licenses/swift-argument-parser-LICENSE.txt) |
-| [Sparkle](https://github.com/sparkle-project/Sparkle) | 2.10.0 | `eef1a539a373c1f1a320624b1130fc5de7b2e100` | [LICENSE](licenses/sparkle-LICENSE) |
-| [eventsource](https://github.com/mattt/EventSource.git) | 1.5.1 | `86b5096ac59ab46e66bd1f6377c604bc1dab0bc2` | [LICENSE.md](licenses/eventsource-LICENSE.md) |
+| [Sparkle](https://github.com/sparkle-project/Sparkle) | 2.11.0 | `bef2743ccad93e1c04e70c44cd80252d90d2637f` | [LICENSE](licenses/sparkle-LICENSE) |
+| [eventsource](https://github.com/mattt/EventSource.git) | 1.6.1 | `c3c9534a38895f13a6fd929ea18619c97f889631` | [LICENSE.md](licenses/eventsource-LICENSE.md) |
 | [keyboardshortcuts](https://github.com/sindresorhus/KeyboardShortcuts.git) | 3.1.0 | `772133d9dbe800fdac0473226822994c5c162c58` | [license](licenses/keyboardshortcuts-license) |
-| [onnxruntime-swift-package-manager](https://github.com/microsoft/onnxruntime-swift-package-manager.git) | 1.24.2 | `b7fb7f7dea8a2469e6335d95a61b8f36d0dc83b2` | [LICENSE](licenses/onnxruntime-swift-package-manager-LICENSE) |
-| [swift-asn1](https://github.com/apple/swift-asn1.git) | 1.7.3 | `3b6410f7dee09eb33cdd26260c5fd47fda19b0e2` | [NOTICE.txt](licenses/swift-asn1-NOTICE.txt), [LICENSE.txt](licenses/swift-asn1-LICENSE.txt) |
+| [onnxruntime-swift-package-manager](https://github.com/microsoft/onnxruntime) | 1.24.2 | `b7fb7f7dea8a2469e6335d95a61b8f36d0dc83b2` | [LICENSE](licenses/onnxruntime-swift-package-manager-LICENSE) |
+| [swift-asn1](https://github.com/apple/swift-asn1.git) | 1.8.1 | `298eca20ac3bff311aea140d21ee221f1cc04460` | [NOTICE.txt](licenses/swift-asn1-NOTICE.txt), [LICENSE.txt](licenses/swift-asn1-LICENSE.txt) |
 | [swift-async-algorithms](https://github.com/apple/swift-async-algorithms.git) | 1.1.7 | `13713a4ffdee8abd929f92568ee9462a46ae26e0` | [LICENSE.txt](licenses/swift-async-algorithms-LICENSE.txt) |
-| [swift-collections](https://github.com/apple/swift-collections.git) | 1.7.1 | `98ef3c98609a1e31b7e157b5b619579001a789d6` | [LICENSE.txt](licenses/swift-collections-LICENSE.txt) |
+| [swift-collections](https://github.com/apple/swift-collections.git) | 1.7.8 | `c423e344e9d88520855da70b8e51c38624895e8b` | [LICENSE.txt](licenses/swift-collections-LICENSE.txt) |
 | [swift-crypto](https://github.com/apple/swift-crypto.git) | 4.5.2 | `da9d28d69ebe3894b18376c8f2395c2f37b8448f` | [NOTICE.txt](licenses/swift-crypto-NOTICE.txt), [LICENSE.txt](licenses/swift-crypto-LICENSE.txt) |
-| [swift-huggingface](https://github.com/huggingface/swift-huggingface.git) | 0.13.0 | `f0a0cb43cb1b402d2bbf6fb10d8981328c449c48` | [LICENSE](licenses/swift-huggingface-LICENSE) |
-| [swift-jinja](https://github.com/huggingface/swift-jinja.git) | 2.5.1 | `4588064a20f3fc093c95f2f7d3359999bf30cae5` | [LICENSE](licenses/swift-jinja-LICENSE) |
-| [swift-transformers](https://github.com/huggingface/swift-transformers.git) | 1.3.4 | `c21fdcde390313a6d98d8e33a346f2c3486c3ab0` | [LICENSE](licenses/swift-transformers-LICENSE) |
-| [yyjson](https://github.com/ibireme/yyjson.git) | 0.12.0 | `8b4a38dc994a110abaec8a400615567bd996105f` | [LICENSE](licenses/yyjson-LICENSE) |
+| [swift-huggingface](https://github.com/huggingface/swift-huggingface.git) | 1.0.2 | `4937896c2202083ddeb7af4396ab6be909c5b572` | [LICENSE](licenses/swift-huggingface-LICENSE) |
+| [swift-jinja](https://github.com/huggingface/swift-jinja.git) | 3.4.0 | `6221a38fbf4719ef1b5cfe406eedf38d035edfde` | [LICENSE](licenses/swift-jinja-LICENSE) |
+| [swift-transformers](https://github.com/huggingface/swift-transformers.git) | 1.4.0 | `402a8a1105f52038b0949d9596981fc9e32bed17` | [LICENSE](licenses/swift-transformers-LICENSE) |
+| [yyjson](https://github.com/ibireme/yyjson.git) | 0.13.0 | `6447536015f3d600f3d65323b10976103b337ca7` | [LICENSE](licenses/yyjson-LICENSE) |
 
 ## ONNX Runtime
 
@@ -39,13 +39,13 @@ Meetings can explicitly download the fast v2.1 palettized v3 model from
 whose model card declares CC BY 4.0. Attribution: FluidInference, GradientDescent2718,
 and NVIDIA NeMo. This is a Core ML conversion of NVIDIA's streaming Sortformer.
 The [upstream model card](licenses/sortformer-model-card.md) is reproduced for
-attribution and limitations. Weights are not bundled; FluidAudio 0.17.3 selects the
+attribution and limitations. Weights are not bundled; FluidAudio 0.18.8 selects the
 upstream revision and cache layout. Local inference requires explicitly prepared
 assets; model and SDK licenses are separate.
 
 ## Built-in language generation
 
-The app links [llama.cpp](https://github.com/ggml-org/llama.cpp) b5046, MIT licensed ([license](licenses/llama.cpp-LICENSE)), from its universal macOS XCFramework. The upstream archive SHA-256 is `c19be78b5f00d8d29a25da41042cb7afa094cbf6280a225abe614b03b20029ab`, pinned in `Packages/FloteLlama/Package.swift`.
+The app links [llama.cpp](https://github.com/ggml-org/llama.cpp) b13584, MIT licensed ([license](licenses/llama.cpp-LICENSE)), from its universal macOS XCFramework. The upstream archive SHA-256 is `146e96aef8e12ab02ec04caa5268b21a0d932c606966cf6e864e54a30672aeab`, pinned in `Packages/FloteLlama/Package.swift`.
 
 Optional Qwen weights are downloaded separately from `Qwen/Qwen2.5-0.5B-Instruct-GGUF`, revision `9217f5db79a29953eb74d5343926648285ec7e67`, file `qwen2.5-0.5b-instruct-q4_k_m.gguf`. Size: 491,400,032 bytes. SHA-256: `74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db`. The [Apache 2.0 license](licenses/qwen2.5-LICENSE) and [pinned model card](licenses/qwen2.5-model-card.md) are included. The model is not bundled in the app.
 
@@ -60,4 +60,4 @@ The 3B model's Qwen Research license permits research/evaluation use; commercial
 
 Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
 
-The native meeting helper includes [whisper.cpp](https://github.com/ggml-org/whisper.cpp), v1.8.2, revision `4979e04f5dcaccb36057e059bbaed8a2f5288315`, under its [MIT license](licenses/whisper.cpp-LICENSE). It includes nlohmann/json 3.11.2 under its [MIT license](licenses/nlohmann-json-LICENSE.MIT). Flote adds allocation-budget checks to the pinned Metal backend; it does not incorporate Meetily source code.
+The native meeting helper includes [whisper.cpp](https://github.com/ggml-org/whisper.cpp), v1.9.6, revision `96ec4d9823e9d0211944172da35f9f29134af990`, under its [MIT license](licenses/whisper.cpp-LICENSE). It includes nlohmann/json 3.11.2 under its [MIT license](licenses/nlohmann-json-LICENSE.MIT). Flote adds allocation-budget checks to the pinned Metal backend; it does not incorporate Meetily source code.
