@@ -8,7 +8,7 @@ Press **⌥⌘N** to open a floating note from any app. When you want to browse 
 
 **[Download flote for macOS](https://github.com/NurNichtWilly/flote-releases/releases/latest)** · [Release notes](RELEASE-NOTES.md)
 
-flote 4.5 · macOS 14 or later · Apple Silicon and Intel
+flote 4.6 · macOS 14 or later · Apple Silicon and Intel
 
 ![The flote Paper workspace showing a coastal notebook and a Markdown note with checkboxes, nested lists and a quote](screenshots/workspace-paper.png)
 
